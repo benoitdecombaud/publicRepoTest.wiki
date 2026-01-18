@@ -4,4 +4,4 @@ The goal of this project is to discover step by step different features of git a
 
 ## Type of project
 
-Idea is to understand if we can use git to do version control of text documents, CAD projects and video edition
+Idea is to understand if we can use git to do version control of [text document](url), CAD projects and video edition
